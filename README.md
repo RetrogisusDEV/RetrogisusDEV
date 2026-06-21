@@ -21,10 +21,10 @@ Soy un joven entusiasta de la tecnología y el scripting, dedicado a ofrecer uti
 
 Actual Setup :
 
-- CPU: AMD Athlon II X2 245
+- CPU: AMD Athlon II X2 250 (Overclocked)
 - GPU: AMD R5 340X
-- RAM: 2GB DDR2
-- Motherboard: ECS 
+- RAM: 8GB DDR3
+- Motherboard: MSI 760G 
 - Case: IBM Thinkcentre A52
 
 ---
