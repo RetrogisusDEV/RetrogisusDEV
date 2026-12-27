@@ -6,7 +6,7 @@ Soy un joven entusiasta de la tecnología y el scripting, dedicado a ofrecer uti
 <div align="center">
   <br>
   
-   <img src="https://gcg-izb3ioec6-tearm2.vercel.app/api/banner&v=2" width="320" height="240" alt="Banner" />
+   <img src="https://gcg-izb3ioec6-tearm2.vercel.app/api/banner&refresh=1" width="320" height="240" alt="Banner" />
    
 </div>
 
