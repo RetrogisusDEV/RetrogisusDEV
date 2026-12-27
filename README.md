@@ -6,7 +6,7 @@ Soy un joven entusiasta de la tecnología y el scripting, dedicado a ofrecer uti
 <div align="center">
   <br>
   
-   <img src="(https://gcg-izb3ioec6-tearm2.vercel.app/api/banner?data=eyJ0MSI6IlTDjVRVTE8gUFJJTkNJUEFMIiwiYWxpZ24xIjoiY2VudGVyIiwiY29sb3IxIjoiI2ZmZmZmZiIsInQyIjoiU3VidMOtdHVsbyBzZWN1bmRhcmlvIiwiYWxpZ24yIjoiY2VudGVyIiwiY29sb3IyIjoiI2Q0ZDRkNCIsImJnQmxhY2siOiIjMGEwYTBhIiwiYmdHcmF5IjoiIzRhNGE0YSJ9)"  />
+   <img src="https://gcg-izb3ioec6-tearm2.vercel.app/api/banner?data=eyJ0MSI6IlTDjVRVTE8gUFJJTkNJUEFMIiwiYWxpZ24xIjoiY2VudGVyIiwiY29sb3IxIjoiI2ZmZmZmZiIsInQyIjoiU3VidMOtdHVsbyBzZWN1bmRhcmlvIiwiYWxpZ24yIjoiY2VudGVyIiwiY29sb3IyIjoiI2Q0ZDRkNCIsImJnQmxhY2siOiIjMGEwYTBhIiwiYmdHcmF5IjoiIzRhNGE0YSJ9" width="320" height="240" alt="Banner" />
    
 </div>
 
