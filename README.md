@@ -6,7 +6,7 @@ Soy un joven entusiasta de la tecnología y el scripting, dedicado a ofrecer uti
 <div align="center">
   <br>
   
-![Retrogisus](https://gcg-izb3ioec6-tearm2.vercel.app/api/banner?data=eyJ0MSI6IlJldHJvZ2lzdXMiLCJhbGlnbjEiOiJjZW50ZXIiLCJjb2xvcjEiOiIjZmZmZmZmIiwidDIiOiJQZW0iLCJhbGlnbjIiOiJjZW50ZXIiLCJjb2xvcjIiOiIjZDRkNGQ0IiwiYmdCbGFjayI6IiMwYTBhMGEiLCJiZ0dyYXkiOiIjNGE0YTRhIn0)
+![TÍTULO PRINCIPAL](https://gcg-izb3ioec6-tearm2.vercel.app/api/banner?data=eyJ0MSI6IlTDjVRVTE8gUFJJTkNJUEFMIiwiYWxpZ24xIjoiY2VudGVyIiwiY29sb3IxIjoiI2ZmZmZmZiIsInQyIjoiU3VidMOtdHVsbyBzZWN1bmRhcmlvIiwiYWxpZ24yIjoiY2VudGVyIiwiY29sb3IyIjoiI2Q0ZDRkNCIsImJnQmxhY2siOiIjMGEwYTBhIiwiYmdHcmF5IjoiIzRhNGE0YSJ9)
   
 </div>
 
@@ -71,6 +71,7 @@ Soy un joven entusiasta de la tecnología y el scripting, dedicado a ofrecer uti
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=RetrogisusDEV&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=material-palenight&locale=es&hide_border=true" height="140" alt="stats graph"  />
+  
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RetrogisusDEV&locale=es&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=material-palenight&hide_border=true" height="140" alt="languages graph"  />
 </div>
 
