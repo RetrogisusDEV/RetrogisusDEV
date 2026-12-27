@@ -6,7 +6,7 @@ Soy un joven entusiasta de la tecnología y el scripting, dedicado a ofrecer uti
 <div align="center">
   <br>
   
-  ![foreground](./foreground.gif)
+  ![RetrogisusDEV](https://gcg-rbi6arpnx-tearm2.vercel.app/api/banner?data=eyJ0MSI6IlJldHJvZ2lzdXNERVYiLCJhbGlnbjEiOiJsZWZ0IiwiY29sb3IxIjoiIzhhZmY5ZCIsInQyIjoiRGVzYXJyb2xsYWRvciAtIEdhbWVyIC0gQ29tcG9zaXRvciIsImFsaWduMiI6ImNlbnRlciIsImNvbG9yMiI6IiNkNGQ0ZDQiLCJiZ0JsYWNrIjoiIzBhMGEwYSIsImJnR3JheSI6IiM0YTRhNGEifQ)
   
 </div>
 
