@@ -1,12 +1,14 @@
 ###
 
 <h1 align="center">Bienvenido a mi perfil.</h1>
-Soy un joven entusiasta de la tecnología y el scripting, dedicado a ofrecer utilidades y herramientas que resuelvan las deficiencias que encuentro en mi camino.
+  Soy un joven entusiasta de la tecnología y el scripting, dedicado a ofrecer utilidades y herramientas que resuelvan las deficiencias que encuentro en mi camino.
 
 <div align="center">
   <br>
   
-![RetrogisusDEV](https://gcg-izb3ioec6-tearm2.vercel.app/api/banner?data=eyJ0MSI6IlJldHJvZ2lzdXNERVYiLCJhbGlnbjEiOiJsZWZ0IiwiY29sb3IxIjoiIzRiZWM5OSIsInQyIjoiUHJvZ3JhbWFkb3IgLSBHYW1lciAtIENvbXBvc2l0b3IiLCJhbGlnbjIiOiJjZW50ZXIiLCJjb2xvcjIiOiIjY2NkZGY1IiwiYmdCbGFjayI6IiMwYTBhMGEiLCJiZ0dyYXkiOiIjMDAwMDAwIn0)
+  ![Retrogisus DEV](https://gcg-indol.vercel.app/api/banner?data=eyJhciI6IjM6MSIsInBhdHRlcm4iOiJzcXVhcmVzIiwibW92ZVNwZWVkIjoxLCJyb3RTcGVlZCI6MSwic2hhcGVEaXIiOiJub25lIiwibW92ZURpciI6InVwLWxlZnQiLCJiZ0JsYWNrIjoiIzA0MGIwOSIsImJnR3JheSI6IiMxMDFlMWMiLCJzdHJva2VNb2RlIjoiY3VzdG9tIiwic3Ryb2tlV2lkdGgiOjAsInN0cm9rZUNvbG9yIjoiI2ZmZmZmZiIsInRleHRzIjpbeyJ0ZXh0IjoiUmV0cm9naXN1cyBERVYiLCJhbGlnbiI6ImxlZnQiLCJjb2xvciI6IiM3YmY5YmUifSx7InRleHQiOiJEZXNhcnJvbGxhZG9yIGVuIG3Dumx0aXBsZXMgw6FyZWEgY29uIGNvbm9jaW1pZW50b3MgZW4gYmFja2VuZCB5IEZyb250ZW5kIiwiYWxpZ24iOiJsZWZ0IiwiY29sb3IiOiIjZmZmZmZmIn0seyJ0ZXh0IjoiVUkvVVgsIGV4cGVyaWVuY2lhIGRlbCB1c3VhcmlvIHkgb3B0aW1pemFjacOzbiIsImFsaWduIjoibGVmdCIsImNvbG9yIjoiI2ZmZmZmZiJ9LHsidGV4dCI6IkRlc2Fycm9sbGFkb3IgLSBHYW1lciAtIENvbXBvc2l0b3IiLCJhbGlnbiI6InJpZ2h0IiwiY29sb3IiOiIjN2E4M2M3In1dfQ)
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RetrogisusDEV&locale=es&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=material-palenight&hide_border=true" height="140" alt="languages graph"  />
    
 </div>
 
@@ -68,11 +70,5 @@ Soy un joven entusiasta de la tecnología y el scripting, dedicado a ofrecer uti
 </details>
 
 ---
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RetrogisusDEV&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=material-palenight&locale=es&hide_border=true" height="140" alt="stats graph"  />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RetrogisusDEV&locale=es&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=material-palenight&hide_border=true" height="140" alt="languages graph"  />
-</div>
 
 ###
